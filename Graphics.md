@@ -1,11 +1,10 @@
-# Graphics
-## Textures
-### rTexture
-#### int getWidth()
-#### int getHeight()
+# Textures
+## rTexture
+### int getWidth()
+### int getHeight()
 ***
-### rLoadTexture(string filename)
+## rLoadTexture(string filename)
 ***
-### rUnloadTexture(rTexture texture)
+## rUnloadTexture(rTexture texture)
 ***
-## CPU Textures
+# CPU Textures
