@@ -1,20 +1,22 @@
-# Textures
-## rTexture
-### int getWidth()
-### int getHeight()
+## Textures
+# rTexture
+## int getWidth()
+## int getHeight()
 
-## rLoadTexture(string filename)
+### rLoadTexture(string filename)
 
-## rDrawTextureSection(rTexture* texture, rVector2 position, rRectangle rectangle, rColor tint)
+### rDrawTextureSection(rTexture* texture, rVector2 position, rRectangle rectangle, rColor tint)
 
-## rDrawTextureReproject(rTexture* texture, rRectangle source, rRectangle target, rColor tint)
+### rDrawTextureReproject(rTexture* texture, rRectangle source, rRectangle target, rColor tint)
 
-## rDrawTexture(rTexture* texture, rVector2 position,
+### rDrawTexture(rTexture* texture, rVector2 position,
 
 # CPU Textures
 ***
 
 ## Primitives
+
+### void rDrawClear(rColor color)
 
 ### rDrawLine(rVector2 pos1, rVector2 pos2, rColor color)
 
